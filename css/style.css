@@ -1,0 +1,70 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+}
+
+.header {
+    padding: 30px 15px;
+    text-align: center;
+    background: linear-gradient(90deg,rgba(209, 220, 255, 1) 1%, rgba(255, 236, 191, 1) 100%);
+    color: rgb(8, 9, 82);
+}
+
+h1 {
+    font-weight: 400;
+}
+
+h1 span {
+    font-weight: 600;
+}
+
+.drum-bg {
+    background-image: url('../images/text-bg.avif');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    min-height: calc(100vh - 96px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 60px 15px;
+}
+
+.card {
+    height: fit-content;
+    padding: 10px;
+    border-radius: 16px;
+    background-color: aliceblue;
+    cursor: pointer;
+    transition: transform .3s linear;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+.card p {
+    margin-top: 10px;
+    text-align: center;
+    font-weight: 600;
+}
+
+
+img {
+    border-radius: 16px;
+    max-width: 150px;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+@media screen and (max-width: 800px) {
+    .drum-bg {
+        flex-direction: column;
+    }
+}
